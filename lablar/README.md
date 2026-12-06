@@ -2,10 +2,11 @@
 
 | Hafta | İçerik | Kurulum ve kullanım |
 |:---:|---|---|
-| 2 | SQL injection, command injection, path traversal; argument injection, SSTI, XXE ve NoSQL ek örnekleri | [Web labı](hafta02/README.md) · [Kodlar](hafta02/) |
+| 2 | SQL injection, command injection, path traversal (directory traversal); argument injection, SSTI, XXE ve NoSQL ek örnekleri | [Web labı](hafta02/README.md) · [Kodlar](hafta02/) |
 | 4 | Dört rakamlı PIN'e brute force ve hata sayfasından key sızıntısı | [Kripto labı](hafta04/README.md) · [Hazır çözümler](hafta04/cozum.py) |
 | 5 | User enumeration ve password spraying, sızan yedekte sözlük saldırısı, k-anonymity ile sızıntı kontrolü | [Parola labı](hafta05/README.md) · [Hazır çözümler](hafta05/cozum.py) · Parola kırma simülatörü |
 | 1–7 | Fatura Masası: SQL enjeksiyonu, kayıt ve alan izinleri, kalıcı XSS, istemci fiyatı, kupon tekrarı, ödeme adımını atlama, JWT payload değiştirme | [Mini lab](mini-lab/README.md) · [Write-up (PDF)](mini-lab/writeup.pdf) |
+| 11 | AI destekli geliştirmede BOLA, SQL injection, bağımsız test ve dolaylı prompt injection | [AI kodlama labı](hafta11/README.md) · [Başlangıç kodu](hafta11/notes.py) |
 
 Python 3.10+ kullanın. Komutları depo kökünde çalıştırın; açık terminal sunucuyu çalışır tutar.
 
@@ -50,5 +51,14 @@ python lablar/mini-lab/app.py
 ```
 
 Tarayıcıda http://127.0.0.1:5050 adresini açın. Sekiz çalışma, zafiyetli ve düzeltilmiş sürümde denenebilir. Ayrıntılar [mini lab yönergesinde](mini-lab/README.md), çözümler [write-up](mini-lab/writeup.pdf) dosyasındadır.
+
+## Hafta 11
+
+```powershell
+cd lablar/hafta11
+python -m unittest -v test_notes.py
+```
+
+Bu lab sunucu veya ek paket gerektirmez. Başlangıçtaki altı başarısız test, kasıtlı zafiyetleri gösterir. Görev ve referans çözüm [lab yönergesindedir](hafta11/README.md).
 
 [Ders ana sayfasına dön](../README.md)

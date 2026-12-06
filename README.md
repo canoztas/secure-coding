@@ -12,12 +12,15 @@ Bu repo ders sunumlarını, lablarını, haftalık özeti ve dönem projesi yön
 | Hafta | Konu | Slayt |
 |:---:|---|:---:|
 | 1 | Giriş, güvenli tasarım ilkeleri ve tehdit modelleme | [HTML](slaytlar/hafta01.html) · [PDF](slaytlar/hafta01.pdf) |
-| 2 | SQL injection, command injection ve path traversal; ek konular | [HTML](slaytlar/hafta02.html) · [PDF](slaytlar/hafta02.pdf) |
+| 2 | SQL injection, command injection, path traversal (directory traversal) ve LFI; ek konular | [HTML](slaytlar/hafta02.html) · [PDF](slaytlar/hafta02.pdf) |
 | 3 | HTTP ve durum kodları; cookie, session, XSS ve savunmaları | [HTML](slaytlar/hafta03.html) · [PDF](slaytlar/hafta03.pdf) |
-| 4 | Neden şifreleriz? Tarihçe, simetrik/asimetrik, Diffie–Hellman, TLS, RNG/nonce, brute force hızları (2026), rainbow table ve salt | [HTML](slaytlar/hafta04.html) · [PDF](slaytlar/hafta04.pdf) |
-| 5 | Authentication: Hafta 1–4 tekrarı, terimleri ve her haftadan gerçek vakalar; parola saldırıları (brute force, sözlük, credential stuffing, password spraying), sızan parolalar, NIST 2025 parola politikası, Argon2id ve MFA; 12 gerçek vaka (kaynak ekran görüntüleriyle) ve terimler | [HTML](slaytlar/hafta05.html) · [PDF](slaytlar/hafta05.pdf) |
+| 4 | Uygulamalı kriptografi: simetrik/asimetrik yöntemler, Diffie–Hellman, TLS, RNG/nonce, hash, HMAC, imza, parola tahmin hızları, rainbow table ve salt | [HTML](slaytlar/hafta04.html) · [PDF](slaytlar/hafta04.pdf) |
+| 5 | Kimlik doğrulama: parola saldırıları, güvenli saklama, NIST parola kuralları, Argon2id, MFA ve oturum yönetimi; giriş ve sıfırlama kodları, gerçek vakalar | [HTML](slaytlar/hafta05.html) · [PDF](slaytlar/hafta05.pdf) |
 | 6 | Yetkilendirme: IDOR/BOLA/BFLA/BOPLA, şirket ve alan erişimleri, RBAC/ABAC/ReBAC kodları, UUID örneği, gerçek vakalar ve etkileşimli erişim denemesi | [HTML](slaytlar/hafta06.html) · [PDF](slaytlar/hafta06.pdf) |
 | 7 | JWT’de simetrik/asimetrik doğrulama ve istemcide saklama; OAuth ve SSO; log toplama, ayrıştırma, grafik ve anomali tespitine giriş; dosya yükleme güvenliği; zafiyet türü–etki ayrımı, bağımsız RCE kapanışı ve Log4Shell örneği | [HTML](slaytlar/hafta07.html) · [PDF](slaytlar/hafta07.pdf) |
+| 8–9 (tek ders) | Güvenli yapılandırma, loglama ve hata yönetimi; yazılım tedarik zinciri, SCA/SBOM; SAST/DAST ile zafiyet tespiti ve bulgu triyajı | [HTML](slaytlar/hafta08.html) · [PDF](slaytlar/hafta08.pdf) |
+| 10 | AI Security, gerçek vakalarla: LLM, RAG ve ajanların çalışma biçimi; adversarial örnekler (panda, dur levhası, Tesla, robotaksi), veri zehirleme ve backdoor, model tedarik zinciri, eğitim verisi sızıntısı; prompt injection, jailbreak, EchoLeak, ajan güvenliği (ölümcül üçlü, Replit) ve deepfake; OWASP LLM Top 10 2026 ve güvenli AI tasarımı | [HTML](slaytlar/hafta10.html) · [PDF](slaytlar/hafta10.pdf) |
+| 11 | AI ile kod yazmak: LLM kodu nasıl yazar (token, softmax, sıcaklık, bağlam penceresi, araç çağrısı), gerçek oturum kaydıyla kod ajanının adım adım çalışması, üretilen kodun güvenliği (Perry, LSCBench, Lovable, hayali paket), ajan saldırı yüzeyi (Replit, Copilot, Nx) ve altı net öneri (istem, izin dosyası, sandbox, paket ve sır, negatif test, CI kapısı) | [HTML](slaytlar/hafta11.html) · [PDF](slaytlar/hafta11.pdf) · [Araştırma notu](arastirma/hafta11-ai-destekli-gelistirme.md) · [Eğitmen notları](arastirma/hafta11-egitmen-notlari.md) |
 
 HTML sürümleri çevrimdışı açılır; ok tuşlarıyla ilerlenir, **F** ile tam ekran açılır.
 
@@ -25,10 +28,11 @@ HTML sürümleri çevrimdışı açılır; ok tuşlarıyla ilerlenir, **F** ile 
 
 | Hafta | Lab | Konu |
 |:---:|---|---|
-| 2 | [Web labı](lablar/hafta02/README.md) | SQL injection, command injection, path traversal; argument injection, SSTI, XXE ve NoSQL ek örnekleri |
+| 2 | [Web labı](lablar/hafta02/README.md) | SQL injection, command injection, path traversal (directory traversal); argument injection, SSTI, XXE ve NoSQL ek örnekleri |
 | 4 | [Kripto labı](lablar/hafta04/README.md) | Dört rakamlı PIN'e brute force ve hata sayfasından key sızıntısı |
 | 5 | [Parola labı](lablar/hafta05/README.md) | User enumeration, password spraying, sızan yedekte sözlük saldırısı, k-anonymity ile sızıntı kontrolü; parola kırma simülatörü |
 | 1–7 | [Mini lab: Fatura Masası](lablar/mini-lab/README.md) | SQL enjeksiyonu, kayıt ve alan izinleri, kalıcı XSS, istemci fiyatı, kupon tekrarı, ödeme adımını atlama, JWT payload değiştirme · [Write-up (PDF)](lablar/mini-lab/writeup.pdf) |
+| 11 | [AI destekli kodlama labı](lablar/hafta11/README.md) | Kasıtlı zafiyetli not uygulamasında BOLA, SQL injection, bağımsız negatif test ve dolaylı prompt injection |
 
 Kurulum ve çalıştırma adımları: [lablar/README.md](lablar/README.md). Lablar Python ile yerelde çalışır ve kasıtlı zafiyetler içerir; yalnız kendi bilgisayarınızda kullanın.
 
